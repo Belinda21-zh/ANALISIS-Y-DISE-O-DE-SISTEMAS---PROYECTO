@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Sistema de Gestión Ventas e Inventario — Minimarket GOYA</title>
+    <meta name="description"
+        content="Sistema de Gestión e Inventario para el Minimarket GOYA — Proyecto Académico de Ingeniería de Sistemas 2026" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+    <!-- Project Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style2.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+
+<body>
+    <!-- ===== TOP BAR ===== -->
+    <!-- <div class="top-bar d-none d-lg-block">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="top-left">
+                    <span><i class="fas fa-map-marker-alt"></i>Av. Principal #123, La Paz,
+                        Bolivia</span>
+                    <span><i class="fas fa-phone"></i>(591) 712 34567</span>
+                    <span><i class="fas fa-envelope"></i>info@minimarketgoya.com</span>
+                </div>
+                <div class="top-right">
+                    <a href="pages/desarrollo.html"><i class="fas fa-sign-in-alt"></i>Acceso al Sistema</a>
+                    <a href="#contacto"><i class="fas fa-headset"></i>Contacto</a>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- ===== MAIN HEADER (Desktop) ===== -->
+    <header class="main-header desktop-only">
+        <div class="header-inner">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Logo -->
+                    <div class="col-lg-2">
+                        <div class="logo-area">
+                            <a href="index.html">
+                                <img src="img\logo2.png" alt="logo GOYA" class="logo-img">
+                                <div class="logo-text">
+                                    <div class="name">GOYA</div>
+                                    <div class="tagline">Minimarket</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Search -->
+                    <div class="col-lg-4">
+                        <div class="search-form" role="search" aria-label="Buscar en el proyecto">
+                            <input type="text" placeholder="Buscar sección del proyecto..." aria-label="Buscar" />
+                            <button type="button" aria-label="Buscar">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Main Navigation -->
+                    <div class="col-lg-5">
+                        <nav aria-label="Navegación principal">
+                            <ul class="main-nav d-flex">
+                                <li class="active"><a href="index.html">Inicio</a></li>
+                                <li>
+                                    <a href="#">Marco Teorico
+                                        <i class="fas fa-angle-down ms-1" style="font-size: 10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li>
+                                            <a href="pages/proyecto.html">Introducción</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/proyecto.html">Antecedentes</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/proyecto.html">Planteamiento</a>
+                                        </li>
+                                        <li><a href="pages/proyecto.html">Formulación</a></li>
+                                        <li><a href="pages/proyecto.html">Objetivos</a></li>
+                                        <li>
+                                            <a href="pages/proyecto.html">Justificación</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/proyecto.html">Alcances y Limitaciones</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/metodologia.html">Metodología</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/diseno.html">Desarrollo e Implementación</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/diseno.html">Conclusiones</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/diseno.html">Recomendaciones y Anexos</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Analisis Estructurado
+                                        <i class="fas fa-angle-down ms-1" style="font-size: 10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li>
+                                            <a href="pages/analisis.html">Modelo
+                                                Ambiental</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/analisis.html #dfd">DFD por Niveles</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/analisis.html #mer">MER</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Análisis O.O.
+                                        <i class="fas fa-angle-down ms-1" style="font-size: 10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li>
+                                            <a href="pages/analisis.html">Casos de Uso de Negocio</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/analisis.html">Casos de Uso</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/analisis.html #clases">Diagrama de Clases</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/analisis.html #casos-uso">Diagrama de Procesos</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="pages/videos.html">Videos
+                                        <i class="fas fa-angle-down ms-1" style="font-size: 10px"></i></a>
+                                    <!-- <ul class="dropdown-menu-custom">
+                                        <li>
+                                            <a href="pages/videos.html">Como hacer un diagra</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/diseno.html">Conclusiones</a>
+                                        </li>
+                                        <li>
+                                            <a href="pages/diseno.html">Recomendaciones y Anexos</a>
+                                        </li>
+                                    </ul> -->
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <!-- CTA -->
+                    <div class="col-lg-1">
+                        <div class="header-actions">
+                            <a href="https://eynar-cast.github.io/Proyecto-Ing.-en-sistemas/#todos" class="btn-sistema">
+                                <i class="fas fa-laptop-code"></i>Sistema
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE HEADER ===== -->
+    <div class="mobile-header-bar mobile-only">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <a href="index.html" class="d-flex align-items-center gap-2">
+                    <div class="logo-circle" style="width: 40px; height: 40px; font-size: 16px">
+                        G
+                    </div>
+                    <span style="
+                font-family: &quot;Josefin Sans&quot;, sans-serif;
+                font-weight: 700;
+                color: var(--primary);
+                font-size: 18px;
+              ">GOYA</span>
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
+        <div class="mobile-nav-header">
+            <span class="title">Minimarket GOYA</span>
+            <button class="mobile-nav-close" id="navClose" aria-label="Cerrar menú">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul>
+            <li>
+                <a href="index.html"><i class="fas fa-home me-2"></i>Inicio</a>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-folder me-2"></i>Marco Teorico
+                    <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="pages/proyecto.html">Introducción</a></li>
+                    <li><a href="pages/proyecto.html">Antecedentes</a></li>
+                    <li><a href="pages/proyecto.html">Planteamiento del Problema</a></li>
+                    <li><a href="pages/proyecto.html">Formulacion del problema</a></li>
+                    <li><a href="pages/proyecto.html">Objetivos</a></li>
+                    <li><a href="pages/proyecto.html">Justificación</a></li>
+                    <li><a href="pages/proyecto.html">Alcances y Límites</a></li>
+                    <li><a href="pages/metodologia.html">Metodología</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-users-cog me-2"></i>Planificación
+                    <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="pages/metodologia.html">Diagrama de Gantt</a></li>
+                    <li><a href="pages/metodologia.html">Diagrama de Pert</a></li>
+                </ul>
+            </li>
+            <!-- <li class="has-sub">
+                <a href="#"><i class="fas fa-file-pen me-2"></i>Planificación
+                    <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="pages/metodologia.html">Diagrama de Gantt</a></li>
+                    <li><a href="pages/metodologia.html">Diagrama de Pert</a></li>
+                </ul>
+            </li> -->
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-project-diagram me-2"></i>Análisis
+                    <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li>
+                        <a href="pages/analisis.html">Análisis Estructurado</a>
+                    </li>
+                    <li><a href="pages/analisis.html">Análisis O.O.</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="pages/videos.html"><i class="fas fa-paperclip me-2"></i>Videos</a>
+            </li>
+            <li>
+                <a href="#contacto"><i class="fas fa-headset me-2"></i>Contacto</a>
+            </li>
+        </ul>
+        <div style="padding: 20px">
+            <a href="https://eynar-cast.github.io/Proyecto-Ing.-en-sistemas/#todos" class="btn-sistema d-block text-center">
+                <i class="fas fa-laptop-code me-2"></i>Sistema de Gestión
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero-section">
+            <div class="hero-bg-circle c1"></div>
+            <div class="hero-bg-circle c2"></div>
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 hero-content" data-aos="fade-right">
+                        <div class="hero-tag">
+                            <i class="fas fa-graduation-cap me-1"></i>Proyecto Académico
+                        </div>
+                        <h1 class="hero-title">
+                            SISTEMA DE GESTIÓN <br />VENTAS E INVENTARIO<br />
+                            <span>MINIMARKET GOYA</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Optimización de procesos de ventas, compras, inventario y
+                            administración mediante tecnología moderna.
+                        </p>
+                        <a href="#capitulos" class="btn-hero">
+                            <i class="fas fa-eye"></i> Ver Proyecto
+                        </a>
+                    </div>
+
+                    <div class="col-lg-6 hero-visual" data-aos="fade-left" data-aos-delay="150">
+                        <!-- Dashboard Mockup -->
+                        <!-- <div class="dashboard-card">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <div class="card-title">Panel de Control</div>
+                                    <div class="card-value">Minimarket GOYA</div>
+                                </div>
+                                <span class="card-badge"><i class="fas fa-circle me-1" style="font-size: 8px"></i>En línea</span>
+                            </div>
+                            <div class="stat-row">
+                                <div class="stat-item">
+                                    <div class="s-label">Productos</div>
+                                    <div class="s-val">1,248</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="s-label">Ventas Hoy</div>
+                                    <div class="s-val">Bs. 3,520</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="s-label">Stock Bajo</div>
+                                    <div class="s-val" style="color: var(--accent)">12</div>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <div style="font-size: 11px; opacity: 0.7; margin-bottom: 6px">
+                                    VENTAS SEMANALES
+                                </div>
+                                <div class="mini-chart">
+                                    <div class="mini-bar" style="height: 40%"></div>
+                                    <div class="mini-bar" style="height: 65%"></div>
+                                    <div class="mini-bar" style="height: 50%"></div>
+                                    <div class="mini-bar" style="height: 80%"></div>
+                                    <div class="mini-bar active" style="height: 100%"></div>
+                                    <div class="mini-bar" style="height: 70%"></div>
+                                    <div class="mini-bar" style="height: 85%"></div>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURES STRIP ===== -->
+        <!-- <section class="features-strip">
+            <div class="container">
+                <div class="row align-items-center g-0">
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+                        <div class="feature-item">
+                            <div class="feature-icon red"><i class="fas fa-boxes"></i></div>
+                            <div class="feature-text">
+                                <h6>Control de Inventario</h6>
+                                <p>Gestión eficiente de productos y stock.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-divider d-none d-md-block mx-2"></div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-item">
+                            <div class="feature-icon yellow">
+                                <i class="fas fa-cash-register"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h6>Ventas Inteligentes</h6>
+                                <p>Registro rápido y seguro de ventas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-divider d-none d-md-block mx-2"></div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-item">
+                            <div class="feature-icon green">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h6>Reportes y Estadísticas</h6>
+                                <p>Información para la toma de decisiones.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-divider d-none d-md-block mx-2"></div>
+                    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-item">
+                            <div class="feature-icon blue">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h6>Seguridad del Sistema</h6>
+                                <p>Control de acceso y respaldo de información.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- ===== CHAPTER CARDS ===== -->
+        <section id="capitulos" class="section-padding">
+            <div class="container">
+                <div class="section-title text-center" data-aos="fade-up">
+                    <div class="pre-title">Estructura del Proyecto</div>
+                    <h2>Capítulos del Proyecto</h2>
+                    <div class="title-underline"></div>
+                    <p>
+                        Sistema de Gestión e Inventario para el Minimarket GOYA
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="chapter-card">
+                            <div id="pages\introduccion.html" class="chapter-card-header">
+                                <div class="chapter-num">01</div>
+                                <h5>Introducción</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    En la actualidad, una gran cantidad de negocios manejará grandes volúmenes de
+                                    información relacionada con ventas, productos e inventarios. Cuando esta
+                                    información no se organizará correctamente, podrán presentarse errores en el
+                                    control de productos, pérdidas económicas y problemas en la administración del
+                                    negocio. Con el avance de la tecnología, un mayor número de empresas utilizará
+                                    sistemas de información para organizar y controlar estos datos de ...
+                                </p>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">02</div>
+                                <h5>Antecedentes</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    El Minimarket Goya abrió sus puertas hace varios años en la ciudad de
+                                    La Paz – El Alto, como un negocio familiar enfocado en la venta de abarrotes,
+                                    productos de primera necesidad y artículos de limpieza. Con el tiempo, el local
+                                    fue ganando clientes en su zona, lo que llevó a los dueños a ampliar el surtido
+                                    de productos y a atender un mayor flujo de personas a diario. Según Kotler y
+                                    Armstrong (2017), el crecimiento de los pequeños negocios comerciales suele ...
+                                </p>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">03</div>
+                                <h5>Planteamiento del Problema</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    Actualmente, muchas tiendas de abarrotes continúan realizando el control de
+                                    ventas e inventario de manera manual, utilizando cuadernos, apuntes o registros
+                                    poco organizados. Aunque este método puede funcionar en negocios pequeños, con
+                                    el tiempo genera diversas dificultades relacionadas con el manejo de la información,
+                                    especialmente cuando existe un movimiento constante de productos y ventas diarias.
+                                </p>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">04</div>
+                                <h5>Formulación del Problema</h5>
+                            </div>
+
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <p>
+                                        El propietario del minimarket "Goya" señala que, al momento de realizar el
+                                        cierre del día,
+                                        no cuentan con un registro exacto de las ventas realizadas ni del stock
+                                        disponible en su
+                                        inventario, lo que les genera pérdidas económicas y desabastecimiento de
+                                        productos sin previo
+                                        aviso. Asimismo, ....
+                                    </p>
+                                    <li>Problema Central</li>
+                                    <li>Problemas Secundarios</li>
+                                </ul>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">05</div>
+                                <h5>Objetivos</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Objetivo General</li>
+                                    <p>
+                                        Desarrollar un sistema web integrado de control de ventas e inventario para el
+                                        minimarket "Goya"
+                                        que permita gestionar de forma eficiente los productos, compras, ventas y
+                                        usuarios del negocio.
+                                    </p>
+                                    <li>Objetivos Específicos</li>
+                                </ul>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">06</div>
+                                <h5>Justificación</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    El minimarket "Goya" opera actualmente con registros manuales para el control de
+                                    ventas, inventario
+                                    y compras a proveedores. Este método genera pérdidas económicas, desabastecimiento
+                                    imprevisto de
+                                    productos e inconsistencias en los montos pagados, situaciones que afectan
+                                    directamente la rentabilidad
+                                    y la administración eficiente del negocio.
+                                </p>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">07</div>
+                                <h5>Alcances y Limitaciones</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Alcances</li>
+                                    <li>Limitaciones</li>
+                                </ul>
+                                <a href="pages/proyecto.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">08</div>
+                                <h5>Metodología</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Métodos de Investigación</li>
+                                    <li>Técnicas e Instrumentos</li>
+                                    <li>Metodología Scrum</li>
+                                    <li>Roles Scrum y Sprints</li>
+                                </ul>
+                                <a href="pages/metodologia.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">09</div>
+                                <h5>Planificación de Actividades</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Diagrama de Gantt</li>
+                                    <li>Diagrama de PERT</li>
+                                </ul>
+                                <a href="pages/metodologia.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">10</div>
+                                <h5>Herramientas Utilizadas</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    Durante el desarrollo del Sistema de Ventas e Inventario para el Minimarket “Goya”
+                                    se emplearon diversas
+                                    herramientas tecnológicas orientadas a las actividades de análisis, diseño,
+                                    documentación, gestión de
+                                    proyectos, desarrollo web y publicación de resultados. La utilización de estas
+                                    herramientas permitió
+                                    optimizar el trabajo colaborativo, ....
+                                </p>
+                                <a href="pages/diseno.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">11</div>
+                                <h5>Análisis Estructurado</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Modelo Ambiental</li>
+                                    <li>DFD por Niveles</li>
+                                    <li>MER</li>
+                                </ul>
+                                <a href="pages/analisis.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">12</div>
+                                <h5>Análisis Orientado a Objetos</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Casos de Uso</li>
+                                    <li>Casos de Uso de Negocio</li>
+                                    <li>Diagrama de Clases</li>
+                                    <li>Diagrama de Procesos</li>
+                                </ul>
+                                <a href="pages/analisis.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">13</div>
+                                <h5>Desarrollo e Implementación</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    En esta etapa se llevó a cabo la construcción e implementación del Sistema de Ventas
+                                    e Inventario para
+                                    el Minimarket “Goya”, tomando como base los resultados obtenidos durante las fases
+                                    de análisis y diseño.
+                                    Se desarrollaron los diferentes módulos funcionales del sistema, la estructura de la
+                                    base de datos y la
+                                    interfaz web, ...
+                                </p>
+                                <a href="pages/diseno.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">14</div>
+                                <h5>Conclusiones</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <p>
+                                    El análisis realizado en el minimarket “Goya” permitió identificar que el uso de
+                                    registros manuales en
+                                    los procesos de ventas, compras e inventario genera diversas dificultades
+                                    administrativas y operativas
+                                    que afectan el funcionamiento eficiente del negocio. Entre los principales problemas
+                                    encontrados destacan ...
+                                </p>
+                                <a href="pages/diseño.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="chapter-card">
+                            <div class="chapter-card-header">
+                                <div class="chapter-num">15–17</div>
+                                <h5>Recomendaciones, Bibliografía y Anexos</h5>
+                            </div>
+                            <div class="chapter-card-body">
+                                <ul>
+                                    <li>Recomendaciones</li>
+                                    <li>Referencias Bibliográficas</li>
+                                    <li>Anexos y Material Complementario</li>
+                                </ul>
+                                <a href="pages/diseno.html" class="btn-chapter">Leer más <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT STRIP ===== -->
+        <section class="about-strip">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="badge-strip">
+                            <i class="fas fa-university"></i>
+                            <span>Proyecto Académico · Analisis y Diseño de Sistemas</span>
+                        </div>
+                        <h2 style="
+                  font-family: &quot;Josefin Sans&quot;, sans-serif;
+                  font-weight: 700;
+                  font-size: clamp(22px, 3vw, 30px);
+                  color: var(--text);
+                  margin-bottom: 16px;
+                ">
+                            Sobre el Proyecto
+                        </h2>
+                        <p style="
+                  color: var(--text-light);
+                  font-size: 14px;
+                  line-height: 1.8;
+                ">
+                            El Sistema de Gestión e Inventario para el Minimarket GOYA es un
+                            proyecto académico de Ingeniería de Sistemas desarrollado con
+                            metodología Scrum, orientado a digitalizar y optimizar los
+                            procesos de ventas, compras, inventario y administración del
+                            negocio.
+                        </p>
+                        <div class="mt-4">
+                            <strong style="
+                    font-size: 13px;
+                    text-transform: uppercase;
+                    letter-spacing: 1px;
+                    color: var(--text);
+                  ">Tecnologías:</strong>
+                            <div class="mt-2">
+                                <span class="tech-badge"><i class="fab fa-html5"></i> HTML5</span>
+                                <span class="tech-badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                <span class="tech-badge"><i class="fab fa-bootstrap"></i> Bootstrap 5</span>
+                                <span class="tech-badge"><i class="fab fa-js"></i> JavaScript</span>
+                                <span class="tech-badge"><i class="fas fa-database"></i> MySQL</span>
+                                <span class="tech-badge"><i class="fab fa-php"></i> PHP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="row g-3">
+                            <div class="col-4 text-center">
+                                <div class="about-stat">
+                                    <div class="stat-num" data-counter="17">17</div>
+                                    <div class="stat-label">Capítulos</div>
+                                </div>
+                            </div>
+                            <div class="col-4 text-center">
+                                <div class="about-stat">
+                                    <div class="stat-num" data-counter="5">5</div>
+                                    <div class="stat-label">Sprints</div>
+                                </div>
+                            </div>
+                            <div class="col-4 text-center">
+                                <div class="about-stat">
+                                    <div class="stat-num" data-counter="3">3</div>
+                                    <div class="stat-label">Módulos</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div
+                                    style="background: #fef2f2; border-left: 4px solid var(--primary); border-radius: 8px; padding: 16px 20px;">
+                                    <h6 style="
+                        font-family: &quot;Josefin Sans&quot;, sans-serif;
+                        font-weight: 700;
+                        color: var(--primary);
+                        margin-bottom: 8px;
+                      ">
+                                        <i class="fas fa-store me-2"></i>Minimarket GOYA
+                                    </h6>
+                                    <p style="
+                        font-size: 13px;
+                        color: var(--text-light);
+                        margin: 0;
+                      ">
+                                        Av. Junín N° 4-24, El Alto<br />
+                                        Todo el año, a los precios más honestos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURED BANNERS ===== -->
+        <section class="featured-banners">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="banner-card banner-1">
+                            <div class="banner-icon"><i class="fas fa-users-cog"></i></div>
+                            <div class="banner-content">
+                                <div class="banner-tag">Capítulo 08</div>
+                                <h3>Metodología Scrum</h3>
+                                <p style="font-size: 13px; opacity: 0.85; margin-bottom: 14px">
+                                    Framework ágil aplicado al desarrollo del sistema de
+                                    gestión.
+                                </p>
+                                <a href="pages/metodologia.html" class="btn-banner">Ver detalles <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="banner-card banner-2">
+                            <div class="banner-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="banner-content">
+                                <div class="banner-tag">Capítulos 11–12</div>
+                                <h3>Diagramas del Sistema</h3>
+                                <p style="font-size: 13px; opacity: 0.85; margin-bottom: 14px">
+                                    DFD, MER, Casos de Uso, Clases y Procesos documentados.
+                                </p>
+                                <a href="pages/analisis.html" class="btn-banner">Explorar <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="banner-card banner-3">
+                            <div class="banner-icon"><i class="fas fa-code"></i></div>
+                            <div class="banner-content">
+                                <div class="banner-tag">Capítulo 13</div>
+                                <h3>Desarrollo e Implementación</h3>
+                                <p style="font-size: 13px; opacity: 0.85; margin-bottom: 14px">
+                                    Construcción del sistema, pruebas y despliegue final.
+                                </p>
+                                <a href="pages/diseno.html" class="btn-banner">Ver proyecto <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== SCROLL TOP ===== -->
+    <div class="scroll-top" id="scrollTop" role="button" tabindex="0" aria-label="Volver arriba">
+        <i class="fas fa-angle-up"></i>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contacto">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="logo-circle-sm">G</div>
+                                <div>
+                                    <h5>Minimarket GOYA</h5>
+                                    <span style="
+                        font-size: 11px;
+                        color: rgba(255, 255, 255, 0.4);
+                        text-transform: uppercase;
+                        letter-spacing: 1px;
+                      ">Sistema de Gestión</span>
+                                </div>
+                            </div>
+                            <p>
+                                Sistema de Gestión e Inventario para el Minimarket GOYA —
+                                Proyecto Académico de Analisis y Diseño de Sistemas (INF-241).
+                            </p>
+                            <div class="footer-social mt-3">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="footer-title">Navegación</h6>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="pages/proyecto.html">Proyecto</a></li>
+                            <li><a href="pages/metodologia.html">Metodología</a></li>
+                            <li><a href="pages/analisis.html">Análisis</a></li>
+                            <li><a href="pages/diseno.html">Desarrollo</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <h6 class="footer-title">Equipo de Desarrollo</h6>
+                        <ul class="footer-links">
+                            <li><a href="#">Univ. Caparicona Quecaño Daynor</a></li>
+                            <li><a href="#">Univ. Castañeta Machicado Eynar Aron</a></li>
+                            <li><a href="#">Univ. Escobar Mamani Lizet</a></li>
+                            <li><a href="#">Univ. Villca Arcaya Belinda</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h6 class="footer-title">Contacto</h6>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i><span>Av. Junín N° 4-24, El Alto</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i><span>(591) 712 34567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i><span>info@minimarketgoya.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i><span>Lun–Vie: 8:00 – 21:00</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Project Scripts -->
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

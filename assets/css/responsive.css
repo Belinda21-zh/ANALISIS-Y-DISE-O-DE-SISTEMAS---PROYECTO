@@ -1,0 +1,159 @@
+/*------------------------------------------------------------------
+  responsive.css — Minimarket GOYA
+  Breakpoints:
+  - xl: 1200px+
+  - lg: 992px – 1199px
+  - md: 768px – 991px
+  - sm: 576px – 767px
+  - xs: < 576px
+-------------------------------------------------------------------*/
+
+/* ===== DESKTOP/MOBILE VISIBILITY ===== */
+@media (max-width: 991px) {
+  .desktop-only { display: none !important; }
+}
+@media (min-width: 992px) {
+  .mobile-only { display: none !important; }
+}
+
+/* ===== LARGE DESKTOP ===== */
+@media (min-width: 1200px) {
+  .container { max-width: 1200px; }
+}
+
+/* ===== TABLET & BELOW (≤991px) ===== */
+@media (max-width: 991px) {
+  /* Hero */
+  .hero-section { min-height: auto; padding: 50px 0; }
+  .hero-visual   { margin-top: 30px; }
+
+  /* Features strip */
+  .feature-divider { display: none !important; }
+  .features-strip .row { justify-content: center; }
+
+  /* Section padding */ 
+  .section-padding { padding: 50px 0; }
+
+  /* About */
+  .about-strip { padding: 40px 0; }
+
+  /* Footer */
+  .footer-top { padding: 40px 0 30px; }
+
+  /* Sidebar stacks below content */
+  .page-content .sidebar { margin-top: 40px; }
+}
+
+/* ===== TABLET (768px – 991px) ===== */
+@media (max-width: 991px) and (min-width: 768px) {
+  .hero-title { font-size: clamp(26px, 4vw, 36px); }
+  .dashboard-card { padding: 16px; }
+  .stat-item .s-val { font-size: 15px; }
+
+  .chapter-card-header h5 { font-size: 13px; }
+
+  .banner-card { min-height: 180px; padding: 28px 24px; }
+  .banner-content h3 { font-size: 18px; }
+}
+
+/* ===== MOBILE (≤767px) ===== */
+@media (max-width: 767px) {
+  /* Hero */
+  .hero-section     { min-height: 420px; padding: 40px 0; }
+  .hero-title       { font-size: clamp(24px, 6vw, 32px); }
+  .hero-subtitle    { font-size: 14px; }
+  .btn-hero         { padding: 12px 24px; font-size: 13px; }
+
+  /* Hero visual */
+  .hero-visual { margin-top: 24px; }
+  .dashboard-card { padding: 14px; }
+  .dashboard-card .card-value { font-size: 20px; }
+  .stat-item .s-val { font-size: 14px; }
+  .stat-row { gap: 6px; }
+
+  /* Features */
+  .features-strip .feature-item {
+    flex-direction: column; text-align: center;
+  }
+  .feature-icon { width: 46px; height: 46px; font-size: 18px; }
+
+  /* Chapter cards */
+  .chapter-card-header { padding: 12px 16px; }
+  .chapter-card-body   { padding: 12px 16px; }
+  .chapter-num         { width: 30px; height: 30px; font-size: 12px; }
+
+  /* Banners */
+  .banner-card         { min-height: 160px; padding: 24px 20px; }
+  .banner-content h3   { font-size: 18px; }
+  .banner-icon         { font-size: 50px; }
+
+  /* About */
+  .about-stat .stat-num { font-size: 28px; }
+
+  /* Section padding */
+  .section-padding { padding: 40px 0; }
+  .section-title   { margin-bottom: 30px; }
+
+  /* Footer */
+  .footer-top    { padding: 36px 0 24px; }
+  .footer-bottom { text-align: center; }
+  .footer-bottom .text-md-end { text-align: center !important; margin-top: 12px; }
+  .footer-social a { margin: 0 6px; }
+
+  /* Scroll top */
+  .scroll-top { bottom: 20px; right: 20px; width: 40px; height: 40px; }
+
+  /* Page nav */
+  .page-nav { flex-direction: column; }
+  .page-nav a { justify-content: center !important; }
+
+  /* Stats grid */
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .stat-card .stat-number { font-size: 26px; }
+
+  /* Diagram box */
+  .diagram-box { padding: 16px; }
+
+  /* Top bar hidden on mobile (Bootstrap d-none already handles it) */
+}
+
+/* ===== SMALL MOBILE (≤480px) ===== */
+@media (max-width: 480px) {
+  .hero-tag { font-size: 10px; padding: 3px 10px; }
+  .hero-title { font-size: clamp(22px, 7vw, 28px); }
+
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat-card { padding: 16px 12px; }
+  .stat-card .stat-number { font-size: 22px; }
+
+  .dashboard-card { padding: 12px; }
+  .stat-row { flex-wrap: wrap; }
+  .stat-item { min-width: 30%; }
+
+  .feature-item { padding: 6px 0; }
+
+  .about-strip .badge-strip { flex-wrap: wrap; font-size: 12px; }
+
+  .btn-banner { padding: 8px 14px; font-size: 12px; }
+
+  .search-form input { padding: 8px 10px; font-size: 13px; }
+
+  .page-hero h1 { font-size: 20px; }
+  .content-wrapper h2 { font-size: 18px; }
+}
+
+/* ===== PRINT ===== */
+@media print {
+  .top-bar,
+  .main-header,
+  .mobile-header-bar,
+  .mobile-nav,
+  .mobile-overlay,
+  .scroll-top,
+  footer { display: none !important; }
+
+  .page-hero { background: none !important; color: var(--text) !important; padding: 20px 0; }
+  .page-hero h1 { color: var(--primary) !important; }
+  .content-wrapper { max-width: 100%; }
+  .diagram-box img { max-height: 400px; object-fit: contain; }
+}

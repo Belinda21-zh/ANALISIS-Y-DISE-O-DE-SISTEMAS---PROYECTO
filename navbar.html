@@ -1,0 +1,181 @@
+<!--
+  components/navbar.html
+  Reusable navigation bar for Minimarket GOYA project.
+  Usage: Include via JavaScript fetch in each page's <div id="navbar-placeholder"></div>
+  Note: Adjust relative paths using data-root attribute on the placeholder.
+-->
+
+<!-- ===== TOP BAR ===== -->
+<!-- <div class="top-bar d-none d-lg-block">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="top-left">
+        <span><i class="fas fa-map-marker-alt"></i>Av. Principal #123, La Paz, Bolivia</span>
+        <span><i class="fas fa-phone"></i>(591) 712 34567</span>
+        <span><i class="fas fa-envelope"></i>info@minimarketgoya.com</span>
+      </div>
+      <div class="top-right">
+        <a href="#"><i class="fas fa-sign-in-alt"></i>Acceso al Sistema</a>
+        <a href="#contacto"><i class="fas fa-headset"></i>Contacto</a>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<!-- ===== MAIN HEADER (Desktop) ===== -->
+<header class="main-header desktop-only">
+  <div class="header-inner">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Logo -->
+        <div class="col-lg-2">
+          <div class="logo-area">
+            <a href="../index.html">
+              <div class="logo-circle">G</div>
+              <div class="logo-text">
+                <div class="name">GOYA</div>
+                <div class="tagline">Minimarket · Sistema</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="col-lg-4">
+          <div class="search-form" role="search" aria-label="Buscar en el proyecto">
+            <input type="text" placeholder="Buscar sección del proyecto..." aria-label="Buscar">
+            <button type="button" aria-label="Ejecutar búsqueda"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <div class="col-lg-5">
+          <nav aria-label="Navegación principal">
+            <ul class="main-nav d-flex">
+              <li class="nav-item-inicio">
+                <a href="../index.html">Inicio</a>
+              </li>
+              <li>
+                <a href="#">Proyecto <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                <ul class="dropdown-menu-custom">
+                  <li><a href="../pages/proyecto.html">Introducción</a></li>
+                  <li><a href="../pages/proyecto.html">Antecedentes</a></li>
+                  <li><a href="../pages/proyecto.html">Planteamiento</a></li>
+                  <li><a href="../pages/proyecto.html">Formulación</a></li>
+                  <li><a href="../pages/proyecto.html">Objetivos</a></li>
+                  <li><a href="../pages/proyecto.html">Justificación</a></li>
+                  <li><a href="../pages/proyecto.html">Alcances y Limitaciones</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#">Metodología <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                <ul class="dropdown-menu-custom">
+                  <li><a href="../pages/metodologia.html">Metodología Scrum</a></li>
+                  <li><a href="../pages/metodologia.html">Planificación (Gantt/PERT)</a></li>
+                  <li><a href="../pages/metodologia.html">Herramientas Utilizadas</a></li>
+                </ul>
+              </li>  
+              <li>
+                <a href="#">Análisis <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                <ul class="dropdown-menu-custom">
+                  <li><a href="../pages/analisis.html">Análisis Estructurado</a></li>
+                  <li><a href="../pages/analisis.html#modelo-ambiental">Modelo Ambiental</a></li>
+                  <li><a href="../pages/analisis.html#dfd">DFD por Niveles</a></li>
+                  <li><a href="../pages/analisis.html#mer">MER</a></li>
+                  <li><a href="../pages/analisis.html">Análisis OO</a></li>
+                  <li><a href="../pages/analisis.html#casos-uso">Casos de Uso</a></li>
+                  <li><a href="../pages/analisis.html#clases">Diagrama de Clases</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#">Diseño <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                <ul class="dropdown-menu-custom">
+                  <li><a href="../pages/diseno.html">Desarrollo e Implementación</a></li>
+                  <li><a href="../pages/diseño.html">Conclusiones</a></li>
+                  <li><a href="../pages/diseñar.html">Recomendaciones y Anexos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="col-lg-1">
+          <div class="header-actions">
+            <a href="https://eynar-cast.github.io/Proyecto-Ing.-en-sistemas/#todos" class="btn-sistema">
+              <i class="fas fa-laptop-code"></i>Sistema
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE HEADER ===== -->
+<div class="mobile-header-bar mobile-only">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="../index.html" class="d-flex align-items-center gap-2">
+        <div class="logo-circle" style="width:40px;height:40px;font-size:16px;">G</div>
+        <span style="font-family:'Josefin Sans',sans-serif;font-weight:700;color:var(--primary);font-size:18px;">GOYA</span>
+      </a>
+      <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+
+<!-- Mobile Nav Drawer -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
+  <div class="mobile-nav-header">
+    <span class="title">Minimarket GOYA</span>
+    <button class="mobile-nav-close" id="navClose" aria-label="Cerrar menú">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <ul>
+    <li><a href="../index.html"><i class="fas fa-home me-2"></i>Inicio</a></li>
+    <li class="has-sub">
+      <a href="#"><i class="fas fa-folder me-2"></i>Proyecto <i class="fas fa-angle-right ms-auto"></i></a>
+      <ul class="sub-menu">
+        <li><a href="../pages/introduccion.html">Introducción</a></li>
+        <li><a href="../pages/antecedentes.html">Antecedentes</a></li>
+        <li><a href="../pages/planteamiento.html">Planteamiento</a></li>
+        <li><a href="../pages/objetivos.html">Objetivos</a></li>
+        <li><a href="../pages/justificacion.html">Justificación</a></li>
+        <li><a href="../pages/alcances.html">Alcances</a></li>
+      </ul>
+    </li>
+    <li class="has-sub">
+      <a href="#"><i class="fas fa-users-cog me-2"></i>Metodología <i class="fas fa-angle-right ms-auto"></i></a>
+      <ul class="sub-menu">
+        <li><a href="../pages/metodologia.html">Metodología Scrum</a></li>
+        <li><a href="../pages/planificacion.html">Planificación</a></li>
+        <li><a href="../pages/herramientas.html">Herramientas</a></li>
+      </ul>
+    </li>
+    <li class="has-sub">
+      <a href="#"><i class="fas fa-project-diagram me-2"></i>Análisis <i class="fas fa-angle-right ms-auto"></i></a>
+      <ul class="sub-menu">
+        <li><a href="../pages/analisis-estructurado.html">Análisis Estructurado</a></li>
+        <li><a href="../pages/analisis-oo.html">Análisis OO</a></li>
+      </ul>
+    </li>
+    <li><a href="../pages/desarrollo.html"><i class="fas fa-code me-2"></i>Desarrollo</a></li>
+    <li><a href="../pages/conclusiones.html"><i class="fas fa-flag-checkered me-2"></i>Conclusiones</a></li>
+    <li><a href="../pages/recomendaciones.html"><i class="fas fa-paperclip me-2"></i>Anexos</a></li>
+    <li><a href="../index.html#contacto"><i class="fas fa-headset me-2"></i>Contacto</a></li>
+  </ul>
+  <div style="padding:20px;">
+    <a href="../pages/desarrollo.html" class="btn-sistema d-block text-center">
+      <i class="fas fa-laptop-code me-2"></i>Sistema de Gestión
+    </a>
+  </div>
+</nav>

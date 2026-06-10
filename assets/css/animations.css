@@ -1,0 +1,218 @@
+/*------------------------------------------------------------------
+  animations.css — Minimarket GOYA
+  Custom animations and transitions beyond AOS library
+-------------------------------------------------------------------*/
+
+/* ===== KEYFRAMES ===== */
+
+/* Fade in up */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Slide in left */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Slide in right */
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Scale in */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Pulse */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.05); }
+}
+
+/* Bounce soft */
+@keyframes bounceSoft {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* Shimmer (loading skeleton) */
+@keyframes shimmer {
+  0%   { background-position: -1000px 0; }
+  100% { background-position:  1000px 0; }
+}
+
+/* Counter number spin */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Bar chart grow */
+@keyframes barGrow {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+
+/* Rotate */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Hero float */
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+/* Underline draw */
+@keyframes drawLine {
+  from { width: 0; }
+  to   { width: 50px; }
+}
+
+/* ===== UTILITY ANIMATION CLASSES ===== */
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease both;
+}
+.animate-fade-in {
+  animation: fadeIn 0.5s ease both;
+}
+.animate-slide-left {
+  animation: slideInLeft 0.6s ease both;
+}
+.animate-slide-right {
+  animation: slideInRight 0.6s ease both;
+}
+.animate-scale-in {
+  animation: scaleIn 0.5s ease both;
+}
+.animate-bounce {
+  animation: bounceSoft 2.4s ease infinite;
+}
+.animate-pulse {
+  animation: pulse 2s ease infinite;
+}
+
+/* Delay helpers */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* ===== PAGE LOAD ANIMATION ===== */
+.page-loaded .hero-content  { animation: slideInLeft  0.8s ease both; }
+.page-loaded .hero-visual   { animation: slideInRight 0.8s 0.2s ease both; }
+.page-loaded .hero-tag      { animation: fadeInUp     0.6s ease both; }
+
+/* Hero dashboard float */
+.hero-visual .dashboard-card {
+  animation: heroFloat 4s ease-in-out infinite;
+}
+
+/* ===== SECTION REVEAL (used with IntersectionObserver in animations.js) ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal.delay-1 { transition-delay: 0.1s; }
+.reveal.delay-2 { transition-delay: 0.2s; }
+.reveal.delay-3 { transition-delay: 0.3s; }
+.reveal.delay-4 { transition-delay: 0.4s; }
+
+/* ===== MINI CHART BARS (hero) ===== */
+.mini-bar {
+  transform-origin: bottom;
+  animation: barGrow 0.8s ease both;
+}
+.mini-bar:nth-child(1) { animation-delay: 0.1s; }
+.mini-bar:nth-child(2) { animation-delay: 0.15s; }
+.mini-bar:nth-child(3) { animation-delay: 0.2s; }
+.mini-bar:nth-child(4) { animation-delay: 0.25s; }
+.mini-bar:nth-child(5) { animation-delay: 0.3s; }
+.mini-bar:nth-child(6) { animation-delay: 0.35s; }
+.mini-bar:nth-child(7) { animation-delay: 0.4s; }
+
+/* ===== CHAPTER CARDS STAGGER ===== */
+.chapter-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+/* ===== COUNTER ANIMATION ===== */
+.counter-value {
+  display: inline-block;
+  animation: countUp 0.5s ease both;
+}
+
+/* ===== STAT NUMBER ANIMATION ===== */
+.about-stat .stat-num {
+  transition: color 0.3s;
+}
+.about-stat:hover .stat-num { color: var(--primary-dark); }
+
+/* ===== LOADER SKELETON ===== */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+/* ===== SCROLL PROGRESS BAR ===== */
+.scroll-progress {
+  position: fixed; top: 0; left: 0;
+  height: 3px; background: var(--primary);
+  z-index: 9999; width: 0%;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 6px rgba(183,46,59,0.5);
+}
+
+/* ===== TYPED TEXT CURSOR ===== */
+.typed-cursor {
+  display: inline-block;
+  width: 2px; height: 1em;
+  background: var(--accent);
+  margin-left: 2px;
+  animation: pulse 1s step-end infinite;
+  vertical-align: text-bottom;
+}
+
+/* ===== HOVER LIFT ===== */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* ===== PAGE TRANSITION ===== */
+.page-transition {
+  animation: fadeIn 0.4s ease both;
+}
+
+/* ===== FOCUS RING ===== */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 3px;
+}

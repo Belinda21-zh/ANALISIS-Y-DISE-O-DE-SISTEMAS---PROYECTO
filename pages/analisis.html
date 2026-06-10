@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Análisis — Sistema de Gestión e Inventario Minimarket GOYA</title>
+    <meta name="description" content="Análisis estructurado y orientado a objetos: DFD, MER, Casos de Uso, Clases y Procesos." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="../assets/css/style2.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+</head>
+
+<body>
+
+    <!-- ===== MAIN HEADER (Desktop) ===== -->
+    <header class="main-header desktop-only">
+        <div class="header-inner">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-2">
+                        <div class="logo-area">
+                            <a href="../index.html">
+                                <img src="../img/logo2.png" alt="logo GOYA" class="logo-img">
+                                <div class="logo-text">
+                                    <div class="name">GOYA</div>
+                                    <div class="tagline">Minimarket</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="search-form" role="search" aria-label="Buscar en el proyecto">
+                            <input type="text" placeholder="Buscar sección del proyecto..." aria-label="Buscar" />
+                            <button type="button" aria-label="Buscar"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <nav aria-label="Navegación principal">
+                            <ul class="main-nav d-flex">
+                                <li><a href="../index.html">Inicio</a></li>
+                                <li>
+                                    <a href="#">Proyecto <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="proyecto.html#introduccion">Introducción</a></li>
+                                        <li><a href="proyecto.html#antecedentes">Antecedentes</a></li>
+                                        <li><a href="proyecto.html#planteamiento">Planteamiento</a></li>
+                                        <li><a href="proyecto.html#formulacion">Formulación</a></li>
+                                        <li><a href="proyecto.html#objetivos">Objetivos</a></li>
+                                        <li><a href="proyecto.html#justificacion">Justificación</a></li>
+                                        <li><a href="proyecto.html#alcances">Alcances y Limitaciones</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Metodología <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="metodologia.html#metodos">Metodología de Investigación</a></li>
+                                        <li><a href="metodologia.html#tecnicas">Técnicas de Investigación</a></li>
+                                        <li><a href="metodologia.html#instrumentos">Instrumentos de Investigación</a></li>
+                                        <li><a href="metodologia.html#scrum">Metodología de Desarrollo</a></li>
+                                        <li><a href="metodologia.html#gantt">Diagrama de Gantt</a></li>
+                                        <li><a href="metodologia.html#pert">Diagrama de Pert</a></li>
+                                    </ul>
+                                </li>
+                                <li class="active">
+                                    <a href="#">Análisis <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="analisis.html#modelo-ambiental">Modelo Ambiental</a></li>
+                                        <li><a href="analisis.html#dfd">DFD por Niveles</a></li>
+                                        <li><a href="analisis.html#mer">MER</a></li>
+                                        <li><a href="analisis.html#casos-uso-negocio">Casos de Uso de Negocio</a></li>
+                                        <li><a href="analisis.html#casos-uso">Casos de Uso</a></li>
+                                        <li><a href="analisis.html#clases">Diagrama de Clases</a></li>
+                                        <li><a href="analisis.html#procesos">Diagrama de Procesos</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Diseño <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="diseno.html#desarrollo">Desarrollo e Implementación</a></li>
+                                        <li><a href="diseno.html#conclusiones">Conclusiones</a></li>
+                                        <li><a href="diseno.html#recomendaciones">Recomendaciones</a></li>
+                                        <li><a href="diseno.html#anexos">Anexos</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-lg-1">
+                        <div class="header-actions">
+                            <a href="diseno.html#desarrollo" class="btn-sistema"><i class="fas fa-laptop-code"></i>Sistema</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE HEADER ===== -->
+    <div class="mobile-header-bar mobile-only">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <a href="../index.html" class="d-flex align-items-center gap-2">
+                    <div class="logo-circle" style="width:40px;height:40px;font-size:16px">G</div>
+                    <span style="font-family:'Josefin Sans',sans-serif;font-weight:700;color:var(--primary);font-size:18px">GOYA</span>
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
+        <div class="mobile-nav-header">
+            <span class="title">Minimarket GOYA</span>
+            <button class="mobile-nav-close" id="navClose" aria-label="Cerrar menú"><i class="fas fa-times"></i></button>
+        </div>
+        <ul>
+            <li><a href="../index.html"><i class="fas fa-home me-2"></i>Inicio</a></li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-folder me-2"></i>Proyecto <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="proyecto.html#introduccion">Introducción</a></li>
+                    <li><a href="proyecto.html#antecedentes">Antecedentes</a></li>
+                    <li><a href="proyecto.html#planteamiento">Planteamiento del Problema</a></li>
+                    <li><a href="proyecto.html#formulacion">Formulación del Problema</a></li>
+                    <li><a href="proyecto.html#objetivos">Objetivos</a></li>
+                    <li><a href="proyecto.html#justificacion">Justificación</a></li>
+                    <li><a href="proyecto.html#alcances">Alcances y Limitaciones</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-users-cog me-2"></i>Metodología <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="metodologia.html#metodos">Metodología de Investigación</a></li>
+                    <li><a href="metodologia.html#tecnicas">Técnicas de Investigación</a></li>
+                    <li><a href="metodologia.html#instrumentos">Instrumentos de Investigación</a></li>
+                    <li><a href="metodologia.html#scrum">Metodología de Desarrollo</a></li>
+                    <li><a href="metodologia.html#gantt">Diagrama de Gantt</a></li>
+                    <li><a href="metodologia.html#pert">Diagrama de Pert</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-project-diagram me-2"></i>Análisis <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="analisis.html#modelo-ambiental">Análisis Estructurado</a></li>
+                    <li><a href="analisis.html#casos-uso">Análisis O.O.</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-paint-brush me-2"></i>Diseño <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="diseno.html#desarrollo">Desarrollo e Implementación</a></li>
+                    <li><a href="diseno.html#conclusiones">Conclusiones</a></li>
+                    <li><a href="diseno.html#recomendaciones">Recomendaciones</a></li>
+                    <li><a href="diseno.html#anexos">Anexos</a></li>
+                </ul>
+            </li>
+            <li><a href="../index.html#contacto"><i class="fas fa-headset me-2"></i>Contacto</a></li>
+        </ul>
+        <div style="padding:20px">
+            <a href="diseno.html#desarrollo" class="btn-sistema d-block text-center">
+                <i class="fas fa-laptop-code me-2"></i>Sistema de Gestión
+            </a>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="breadcrumb">
+                <a href="../index.html">Inicio</a>
+                <span>›</span>
+                <span class="current">Análisis</span>
+            </nav>
+            <div class="chapter-badge">Capítulos 11 – 12</div>
+            <h1><i class="fas fa-project-diagram me-2"></i>Análisis y Diseño del Sistema</h1>
+        </div>
+    </section>
+
+    <!-- ===== PAGE CONTENT ===== -->
+    <section class="page-content">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Sidebar -->
+                <div class="col-lg-3" data-aos="fade-right">
+                    <div class="sidebar-widget">
+                        <div class="sidebar-widget-title"><i class="fas fa-list me-2"></i>Contenido</div>
+                        <ul class="chapter-nav-list">
+                            <li><a href="#analisis-estructurado" class="active"><span class="num">11. </span>Ánalisis y Diseño Estructurado</span></a></li>
+                            <li><a href="#modelo-ambiental"><span class="num">11.1</span>Modelo Ambiental</a></li>
+                            <li><a href="#dfd"><span class="num">11.2</span>DFD</a></li>
+                            <li><a href="#dfd-nivel0"><span class="num">11.2.1</span>DFD Nivel 0</a></li>
+                            <li><a href="#dfd-nivel1"><span class="num">11.2.2</span>DFD Nivel 1</a></li>
+                            <li><a href="#dfd-nivel2"><span class="num">11.2.3</span>DFD Nivel 2</a></li>
+                            <li><a href="#mer"><span class="num">11.3</span>MER</a></li>
+                            <li><a href="#analisis-oo" class="active"><span class="num">12. </span>Análisis y Diseño Orientado a Objetos</span></a></li>
+                            <li><a href="#casos-uso-negocio"><span class="num">12.1</span>Casos de Uso Negocio</a></li>
+                            <li><a href="#casos-uso"><span class="num">12.2</span>Casos de Uso</a></li>
+                            <li><a href="#clases"><span class="num">12.3</span>Diagrama de Clases</a></li>
+                            <li><a href="#procesos"><span class="num">12.4</span>Diagrama de Procesos</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-lg-9">
+                    <div class="content-wrapper" data-aos="fade-up">
+
+                        <!-- ===== CAP 11: ANÁLISIS ESTRUCTURADO ===== -->
+                        <h2 id="analisis-estructurado">11. Análisis y Diseño Estructurado</h2>
+
+                        <!-- 11.1 Modelo Ambiental -->
+                        <section id="modelo-ambiental">
+                            <h3>11.1. Modelo Ambiental</h3>
+                            <h5>a)	Declaración de Propósitos</h5>
+                            <p>Realizar un sistema de ventas e inventario para el Minimarket “GOYA” bajo el modelo ambiental, que permita gestionar de forma eficiente los productos, compras, ventas, clientes, proveedores y usuarios del negocio, proporcionando información en tiempo real sobre el stock disponible, alertas de productos por debajo del mínimo, registro de transacciones con distintos tipos de pago y control de acceso mediante roles diferenciados.</p>
+                            <h5>b)  Diagrama de contexto</h5>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama de contexto.png" alt="Modelo Ambiental" class="img-fluid" />
+                                <div class="diagram-caption"></div>
+                            </div>
+                            <h5>c)	Lista de acontecimientos</h5>
+                            <ul>
+                                <li>Registro de venta: El empleado (cajero) registra en el sistema los productos que lleva el cliente, indicando cantidades y tipo de pago (efectivo, tarjeta o QR). El sistema calcula el total, descuenta el stock y genera el ticket de compra.</li>
+                                <li>Consulta de inventario: El empleado o administrador consulta el stock disponible de un producto en tiempo real para verificar si se encuentra antes de ofrecerlo al cliente.</li>
+                                <li>Alerta de stock mínimo: El sistema monitorea el inventario y genera automáticamente una alerta al administrador cuando un producto cae por debajo del stock mínimo configurado, evitando el desabastecimiento.</li>
+                                <li>Registro de nuevo producto: El administrador ingresa al sistema los datos de un nuevo producto: nombre, categoría, precio, stock mínimo e imagen referencial.</li>
+                                <li>Registro de compra a proveedor: El administrador carga los datos de un pedido a proveedor: productos adquiridos, cantidades, precios de compra y total pagado. El sistema actualiza automáticamente el inventario.</li>
+                            </ul>
+                        </section>
+
+                        <!-- 11.2 DFD -->
+                        <section id="dfd">
+                            <h3>11.2. Diagrama de Flujo de Datos (DFD)</h3>
+                        </section>
+
+                        <section id="dfd-nivel0">
+                            <h3>11.2.1. DFD Nivel 0 — Diagrama de Contexto</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\nivel 0.png" alt="DFD Nivel 0" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 11.2 — DFD Nivel 0</div>
+                            </div>
+                        </section>
+
+                        <section id="dfd-nivel1">
+                            <h3>11.2.2. DFD Nivel 1</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\nivel 1.png" alt="DFD Nivel 1" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 11.3 — DFD Nivel 1</div>
+                            </div>
+                        </section>
+
+                        <section id="dfd-nivel2">
+                            <h3>11.2.3. DFD Nivel 2</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\nivel 2.png" alt="DFD Nivel 2" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 11.4 — DFD Nivel 2</div>
+                            </div>
+                        </section>
+
+                        <!-- 11.3 MER -->
+                        <section id="mer">
+                            <h3>11.3. Modelo Entidad-Relación (MER)</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama E - R.png" alt="MER" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 11.5 — Modelo Entidad-Relación</div>
+                            </div>
+                        </section>
+
+                        <!-- ===== CAP 12: ANÁLISIS OO ===== -->
+                        <h2 id="analisis-oo">12. Análisis y Diseño Orientado a Objetos</h2>
+
+                        <section id="casos-uso-negocio">
+                            <h3>12.1. Diagrama de Casos de Uso de Negocio</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama de Casos de Uso de Negocio.png" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 12.1 — Diagrama de Casos de Uso de Negocio</div>
+                            </div>
+                        </section>
+
+                        <section id="casos-uso">
+                            <h3>12.2. Diagrama de Casos de Uso</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama de caso de uso.png" alt="Diagrama de Casos de Uso" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 12.2 — Diagrama de Casos de Uso</div>
+                            </div>
+                        </section>
+
+                        <section id="clases">
+                            <h3>12.3. Diagrama de Clases</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama de clases.drawio.png" alt="Diagrama de Clases" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 12.3 — Diagrama de Clases</div>
+                            </div>
+                        </section>
+
+                        <section id="procesos">
+                            <h3>12.4. Diagrama de Procesos</h3>
+                            <div class="diagram-box">
+                                <img src="..\img\Diagrama de procesos.png" alt="Diagrama de Procesos" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-image me-1"></i>Figura 12.4 — Diagrama de Procesos</div>
+                            </div>
+
+                            <div class="page-nav">
+                                <a href="metodologia.html" class="prev"><i class="fas fa-arrow-left"></i> Metodología</a>
+                                <a href="diseno.html" class="next">Diseño <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </section>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SCROLL TOP ===== -->
+    <div class="scroll-top" id="scrollTop" role="button" tabindex="0" aria-label="Volver arriba">
+        <i class="fas fa-angle-up"></i>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contacto">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="logo-circle-sm">G</div>
+                                <div>
+                                    <h5>Minimarket GOYA</h5>
+                                    <span style="
+                        font-size: 11px;
+                        color: rgba(255, 255, 255, 0.4);
+                        text-transform: uppercase;
+                        letter-spacing: 1px;
+                      ">Sistema de Gestión</span>
+                                </div>
+                            </div>
+                            <p>
+                                Sistema de Gestión e Inventario para el Minimarket GOYA —
+                                Proyecto Académico de Analisis y Diseño de Sistemas (INF-241).
+                            </p>
+                            <div class="footer-social mt-3">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="footer-title">Navegación</h6>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="pages/proyecto.html">Proyecto</a></li>
+                            <li><a href="pages/metodologia.html">Metodología</a></li>
+                            <li><a href="pages/analisis.html">Análisis</a></li>
+                            <li><a href="pages/diseno.html">Desarrollo</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <h6 class="footer-title">Equipo de Desarrollo</h6>
+                        <ul class="footer-links">
+                            <li><a href="#">Univ. Caparicona Quecaño Daynor</a></li>
+                            <li><a href="#">Univ. Castañeta Machicado Eynar Aron</a></li>
+                            <li><a href="#">Univ. Escobar Mamani Lizet</a></li>
+                            <li><a href="#">Univ. Villca Arcaya Belinda</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h6 class="footer-title">Contacto</h6>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i><span>Av. Junín N° 4-24, El Alto</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i><span>(591) 712 34567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i><span>info@minimarketgoya.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i><span>Lun–Vie: 8:00 – 21:00</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

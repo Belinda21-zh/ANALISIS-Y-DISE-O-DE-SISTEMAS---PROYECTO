@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Diseño — Sistema de Gestión e Inventario Minimarket GOYA</title>
+    <meta name="description" content="Desarrollo, Implementación, Conclusiones, Recomendaciones y Anexos del proyecto." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="../assets/css/style2.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+
+    <style>
+        /* Galería de Anexos */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+        .gallery-item {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .gallery-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-item-caption {
+            padding: 8px 12px;
+            font-size: 12px;
+            color: var(--text-light);
+            text-align: center;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== MAIN HEADER (Desktop) ===== -->
+    <header class="main-header desktop-only">
+        <div class="header-inner">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-2">
+                        <div class="logo-area">
+                            <a href="../index.html">
+                                <img src="../img/logo2.png" alt="logo GOYA" class="logo-img">
+                                <div class="logo-text">
+                                    <div class="name">GOYA</div>
+                                    <div class="tagline">Minimarket</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="search-form" role="search" aria-label="Buscar en el proyecto">
+                            <input type="text" placeholder="Buscar sección del proyecto..." aria-label="Buscar" />
+                            <button type="button" aria-label="Buscar"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <nav aria-label="Navegación principal">
+                            <ul class="main-nav d-flex">
+                                <li><a href="../index.html">Inicio</a></li>
+                                <li>
+                                    <a href="#">Proyecto <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="proyecto.html#introduccion">Introducción</a></li>
+                                        <li><a href="proyecto.html#antecedentes">Antecedentes</a></li>
+                                        <li><a href="proyecto.html#planteamiento">Planteamiento</a></li>
+                                        <li><a href="proyecto.html#formulacion">Formulación</a></li>
+                                        <li><a href="proyecto.html#objetivos">Objetivos</a></li>
+                                        <li><a href="proyecto.html#justificacion">Justificación</a></li>
+                                        <li><a href="proyecto.html#alcances">Alcances y Limitaciones</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Metodología <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="metodologia.html#metodos">Metodología de Investigación</a></li>
+                                        <li><a href="metodologia.html#tecnicas">Técnicas de Investigación</a></li>
+                                        <li><a href="metodologia.html#instrumentos">Instrumentos de Investigación</a></li>
+                                        <li><a href="metodologia.html#scrum">Metodología de Desarrollo</a></li>
+                                        <li><a href="metodologia.html#gantt">Diagrama de Gantt</a></li>
+                                        <li><a href="metodologia.html#pert">Diagrama de Pert</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Análisis <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="analisis.html#modelo-ambiental">Modelo Ambiental</a></li>
+                                        <li><a href="analisis.html#dfd">DFD por Niveles</a></li>
+                                        <li><a href="analisis.html#mer">MER</a></li>
+                                        <li><a href="analisis.html#casos-uso-negocio">Casos de Uso de Negocio</a></li>
+                                        <li><a href="analisis.html#casos-uso">Casos de Uso</a></li>
+                                        <li><a href="analisis.html#clases">Diagrama de Clases</a></li>
+                                        <li><a href="analisis.html#procesos">Diagrama de Procesos</a></li>
+                                    </ul>
+                                </li>
+                                <li class="active">
+                                    <a href="#">Diseño <i class="fas fa-angle-down ms-1" style="font-size:10px"></i></a>
+                                    <ul class="dropdown-menu-custom">
+                                        <li><a href="diseno.html#desarrollo">Desarrollo e Implementación</a></li>
+                                        <li><a href="diseno.html#conclusiones">Conclusiones</a></li>
+                                        <li><a href="diseno.html#recomendaciones">Recomendaciones</a></li>
+                                        <li><a href="diseno.html#anexos">Anexos</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-lg-1">
+                        <div class="header-actions">
+                            <a href="#desarrollo" class="btn-sistema"><i class="fas fa-laptop-code"></i>Sistema</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE HEADER ===== -->
+    <div class="mobile-header-bar mobile-only">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <a href="../index.html" class="d-flex align-items-center gap-2">
+                    <div class="logo-circle" style="width:40px;height:40px;font-size:16px">G</div>
+                    <span style="font-family:'Josefin Sans',sans-serif;font-weight:700;color:var(--primary);font-size:18px">GOYA</span>
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
+        <div class="mobile-nav-header">
+            <span class="title">Minimarket GOYA</span>
+            <button class="mobile-nav-close" id="navClose" aria-label="Cerrar menú"><i class="fas fa-times"></i></button>
+        </div>
+        <ul>
+            <li><a href="../index.html"><i class="fas fa-home me-2"></i>Inicio</a></li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-folder me-2"></i>Proyecto <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="proyecto.html#introduccion">Introducción</a></li>
+                    <li><a href="proyecto.html#antecedentes">Antecedentes</a></li>
+                    <li><a href="proyecto.html#planteamiento">Planteamiento del Problema</a></li>
+                    <li><a href="proyecto.html#formulacion">Formulación del Problema</a></li>
+                    <li><a href="proyecto.html#objetivos">Objetivos</a></li>
+                    <li><a href="proyecto.html#justificacion">Justificación</a></li>
+                    <li><a href="proyecto.html#alcances">Alcances y Limitaciones</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-users-cog me-2"></i>Metodología <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="metodologia.html#metodos">Metodología de Investigación</a></li>
+                    <li><a href="metodologia.html#tecnicas">Técnicas de Investigación</a></li>
+                    <li><a href="metodologia.html#instrumentos">Instrumentos de Investigación</a></li>
+                    <li><a href="metodologia.html#scrum">Metodología de Desarrollo</a></li>
+                    <li><a href="metodologia.html#gantt">Diagrama de Gantt</a></li>
+                    <li><a href="metodologia.html#pert">Diagrama de Pert</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-project-diagram me-2"></i>Análisis <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="analisis.html#modelo-ambiental">Análisis Estructurado</a></li>
+                    <li><a href="analisis.html#casos-uso">Análisis O.O.</a></li>
+                </ul>
+            </li>
+            <li class="has-sub">
+                <a href="#"><i class="fas fa-paint-brush me-2"></i>Diseño <i class="fas fa-angle-right ms-auto"></i></a>
+                <ul class="sub-menu">
+                    <li><a href="#desarrollo">Desarrollo e Implementación</a></li>
+                    <li><a href="#conclusiones">Conclusiones</a></li>
+                    <li><a href="#recomendaciones">Recomendaciones</a></li>
+                    <li><a href="#anexos">Anexos</a></li>
+                </ul>
+            </li>
+            <li><a href="../index.html#contacto"><i class="fas fa-headset me-2"></i>Contacto</a></li>
+        </ul>
+        <div style="padding:20px">
+            <a href="#desarrollo" class="btn-sistema d-block text-center">
+                <i class="fas fa-laptop-code me-2"></i>Sistema de Gestión
+            </a>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="breadcrumb">
+                <a href="../index.html">Inicio</a>
+                <span>›</span>
+                <span class="current">Diseño</span>
+            </nav>
+            <div class="chapter-badge">Capítulos 13 – 16</div>
+            <h1><i class="fas fa-code me-2"></i>Desarrollo, Conclusiones y Anexos</h1>
+        </div>
+    </section>
+
+    <!-- ===== PAGE CONTENT ===== -->
+    <section class="page-content">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Sidebar -->
+                <div class="col-lg-3" data-aos="fade-right">
+                    <div class="sidebar-widget">
+                        <div class="sidebar-widget-title"><i class="fas fa-list me-2"></i>Contenido</div>
+                        <ul class="chapter-nav-list">
+                            <li><a href="#desarrollo" class="active"><span class="num">13</span>Desarrollo</a></li>
+                            <li><a href="#conclusiones"><span class="num">14</span>Conclusiones</a></li>
+                            <li><a href="#recomendaciones"><span class="num">15</span>Recomendaciones</a></li>
+                            <li><a href="#anexos"><span class="num">16</span>Anexos</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-lg-9">
+                    <div class="content-wrapper" data-aos="fade-up">
+
+                        <!-- 13. Desarrollo e Implementación -->
+                        <section id="desarrollo">
+                            <h2>13. Desarrollo e Implementación</h2>
+                            <p>La fase de desarrollo e implementación del Sistema de Gestión e Inventario para el Minimarket GOYA se llevó a cabo siguiendo las directrices definidas en el Product Backlog y ejecutando los cinco Sprints planificados con la metodología Scrum.</p>
+                            <h3>Arquitectura del Sistema</h3>
+                            <p>El sistema fue desarrollado con una arquitectura cliente-servidor en tres capas: capa de presentación (HTML5, CSS3, Bootstrap 5, JavaScript), capa de lógica de negocio (PHP) y capa de datos (MySQL). Esta separación de responsabilidades facilita el mantenimiento, la escalabilidad y las pruebas del sistema.</p>
+                            <div class="diagram-box">
+                                <img src="..\img\img2.png" alt="Dashboard del Sistema" class="img-fluid" />
+                                <div class="diagram-caption"><i class="fas fa-desktop me-1"></i>Figura 13.1 — Vista del Dashboard del Sistema GOYA</div>
+                            </div>
+                        </section>
+                        <br>
+                        <!-- 14. Conclusiones -->
+                        <section id="conclusiones">
+                            <h2>14. Conclusiones</h2>
+                            <p>El análisis realizado en el minimarket “Goya” permitió identificar que el uso de registros manuales en los procesos de ventas, compras e inventario genera diversas dificultades administrativas y operativas que afectan el funcionamiento eficiente del negocio. Entre los principales problemas encontrados destacan la falta de control exacto del stock, pérdidas económicas ocasionadas por errores de registro, desorganización de la información y dificultades para realizar un adecuado control de ingresos y egresos.</p>
+                            <p>Frente a esta problemática, el desarrollo de un sistema web de ventas e inventario representa una solución tecnológica adecuada para mejorar la administración del minimarket. La automatización de los procesos permitirá registrar de forma organizada las operaciones comerciales, controlar el inventario en tiempo real y disponer de información confiable para la toma de decisiones.</p>
+                            <p>Además, la implementación de módulos de productos, ventas, compras, clientes, proveedores y usuarios contribuirá a centralizar toda la información del negocio en una sola plataforma, reduciendo errores y facilitando las actividades diarias del personal. Del mismo modo, el uso de roles y permisos mejorará la seguridad e integridad de los datos almacenados en el sistema.</p>
+                            <p>Finalmente, el proyecto demuestra la importancia de aplicar herramientas de análisis y diseño de sistemas en pequeños negocios comerciales, evidenciando que la incorporación de soluciones informáticas puede contribuir significativamente a optimizar procesos administrativos, mejorar el control operativo y fortalecer el crecimiento organizacional del minimarket “Goya”.</p>
+                        </section>
+                        <br>
+                        <!-- 15. Recomendaciones -->
+                        <section id="recomendaciones">
+                            <h2>15. Recomendaciones</h2>
+                            <ul>
+                                <li>Implementar el sistema web de ventas e inventario de manera gradual, realizando previamente pruebas de funcionamiento para garantizar la estabilidad y confiabilidad de la aplicación.</li>
+                                <li>Capacitar al personal del minimarket “Goya” en el uso correcto del sistema, especialmente en el registro de ventas, control de inventario y generación de reportes administrativos.</li>
+                                <li>Realizar copias de seguridad periódicas de la base de datos para evitar la pérdida de información importante relacionada con productos, ventas y compras.</li>
+                                <li>Mantener actualizado el catálogo de productos y el stock disponible dentro del sistema para asegurar un control más preciso del inventario.</li>
+                                <li>Establecer roles y permisos adecuados para cada usuario del sistema, evitando modificaciones no autorizadas en la información del negocio.</li>
+                                <li>Considerar futuras mejoras del sistema, como integración con lectores de código de barras, facturación electrónica o herramientas estadísticas que permitan ampliar las funcionalidades del proyecto.</li>
+                                <li>Realizar mantenimiento preventivo y correctivo del sistema para garantizar su correcto funcionamiento y adaptación a las futuras necesidades del minimarket.</li>
+                            </ul>
+                        </section>
+
+                        <!-- 16. Anexos -->
+                        <section id="anexos">
+                            <h2>16. Anexos</h2>
+                            <div class="diagram-box">
+                                <img src="..\img\Árbol de problemas.png" alt="Dashboard del Sistema" class="img-fluid" />
+                                <div class="diagram-caption"><i></i>Arbol de Problemas</div>
+                            </div>
+                            <div class="diagram-box">
+                                <img src="..\img\Imagen8.png" alt="Dashboard del Sistema" class="img-fluid" />
+                                <div class="diagram-caption"><i></i>Preguntas de la entrevista</div>
+                            </div>
+                            <div class="diagram-box">
+                                <img src="..\img\Imagen9.png" alt="Dashboard del Sistema" class="img-fluid" />
+                                <div class="diagram-caption"><i></i>draw.io - herramienta de modelado </div>
+                            </div>
+                            <div class="diagram-box">
+                                <img src="..\img\Imagen10.png" alt="Dashboard del Sistema" class="img-fluid" />
+                                <div class="diagram-caption"><i></i>Trello - herramienta de desarrollo</div>
+                            </div>
+                        </section>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SCROLL TOP ===== -->
+    <div class="scroll-top" id="scrollTop" role="button" tabindex="0" aria-label="Volver arriba">
+        <i class="fas fa-angle-up"></i>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contacto">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-brand">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="logo-circle-sm">G</div>
+                                <div>
+                                    <h5>Minimarket GOYA</h5>
+                                    <span style="
+                        font-size: 11px;
+                        color: rgba(255, 255, 255, 0.4);
+                        text-transform: uppercase;
+                        letter-spacing: 1px;
+                      ">Sistema de Gestión</span>
+                                </div>
+                            </div>
+                            <p>
+                                Sistema de Gestión e Inventario para el Minimarket GOYA —
+                                Proyecto Académico de Analisis y Diseño de Sistemas (INF-241).
+                            </p>
+                            <div class="footer-social mt-3">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="footer-title">Navegación</h6>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="pages/proyecto.html">Proyecto</a></li>
+                            <li><a href="pages/metodologia.html">Metodología</a></li>
+                            <li><a href="pages/analisis.html">Análisis</a></li>
+                            <li><a href="pages/diseno.html">Desarrollo</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <h6 class="footer-title">Equipo de Desarrollo</h6>
+                        <ul class="footer-links">
+                            <li><a href="#">Univ. Caparicona Quecaño Daynor</a></li>
+                            <li><a href="#">Univ. Castañeta Machicado Eynar Aron</a></li>
+                            <li><a href="#">Univ. Escobar Mamani Lizet</a></li>
+                            <li><a href="#">Univ. Villca Arcaya Belinda</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h6 class="footer-title">Contacto</h6>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i><span>Av. Junín N° 4-24, El Alto</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i><span>(591) 712 34567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i><span>info@minimarketgoya.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i><span>Lun–Vie: 8:00 – 21:00</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="../assets/js/animations.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
